@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.spec
+# firmware and pictures are never committed
+*.bin
+*.png
+*.jpg
+*.jpeg
+*.mov
+*.exe
+.claude/
+!docs/*.jpg
+!docs/*.png
