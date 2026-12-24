@@ -33,9 +33,8 @@ choose a port, pick a picture, press Flash.
 
 ## Who wrote it
 
-Created by **Loki** of **Runebound Arcana**. The code was written with
-Claude Code (Anthropic) at Loki's direction, working from Loki's notes on the
-Cairn 142 boot splash patch.
+Created by **Loki** of **Runebound Arcana** alongside Claude Code, from Loki's
+notes on the Cairn 142 boot splash patch.
 
 This is an independent project. It is not affiliated with or endorsed by
 Elecrow, MeshCore or the authors of Cairn.
