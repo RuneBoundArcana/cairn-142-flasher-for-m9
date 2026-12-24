@@ -11,6 +11,14 @@ Choose the port, pick a picture, press **Flash**.
 
 </div>
 
+<div align="center">
+
+**[Open it in your browser](https://runeboundarcana.github.io/cairn-142-flasher-for-m9/)**
+(Chrome or Edge) &nbsp;·&nbsp;
+**[Download for Windows](https://github.com/RuneBoundArcana/cairn-142-flasher-for-m9/releases/latest)**
+
+</div>
+
 ## What it does
 
 It replaces the small boot icon on a ThinkNode M9 with your own 320x240
