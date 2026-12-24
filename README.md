@@ -140,3 +140,11 @@ folder holding two patched builds.
 
 - [esptool-js](https://github.com/espressif/esptool-js) 0.7.1 by Espressif (Apache-2.0), in `web/vendor/`
 - Cinzel Decorative by Natanael Gama (SIL Open Font License), in `web/fonts/`
+
+## Licence
+
+Copyright (C) 2026 Runebound Arcana.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 2 of the licence, or (at your option) any later version. It comes with no warranty. The full text is in [LICENSE](LICENSE).
+
+The bundled pieces keep their own licences: esptool (GPL-2.0-or-later), esptool-js (Apache-2.0) and the Cinzel Decorative font (SIL Open Font License). Apache-2.0 is compatible with GPL version 3 but not version 2, so the web version, which includes esptool-js, is distributed under version 3 or later.
