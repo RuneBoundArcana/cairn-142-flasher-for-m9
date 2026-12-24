@@ -11,11 +11,6 @@ Choose the port, pick a picture, press **Flash**.
 
 </div>
 
-> [!WARNING]
-> **Not yet tested on a real device, or with a real stock firmware file.** It is
-> tested against existing patched builds and a simulated device. Run
-> **Test connection** first.
-
 ## What it does
 
 It replaces the small boot icon on a ThinkNode M9 with your own 320x240
